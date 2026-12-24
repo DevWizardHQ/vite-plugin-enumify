@@ -57,7 +57,7 @@
   "devDependencies": {
     "@types/node": "^26.6.3",
     "prettier": "^3.9.9",
-    "rollup": "^4.63.5",
+    "rollup": "^5.2.0",
     "typescript": "^6.0.3",
     "unbuild": "^3.6.1",
     "vite": "^8.3.1",
